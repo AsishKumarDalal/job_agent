@@ -7,6 +7,15 @@ Run: .venv/bin/python -m streamlit run src/web/app.py
 from __future__ import annotations
 
 import json
+import sys
+from pathlib import Path
+
+# Streamlit Cloud installs requirements.txt but not `pip install -e .`, so
+# src/ (home of talent_scout) is not importable there. Add it explicitly;
+# locally this is a harmless duplicate of the editable install.
+_SRC = str(Path(__file__).resolve().parents[1])
+if _SRC not in sys.path:
+    sys.path.insert(0, _SRC)
 
 import streamlit as st
 from langgraph.types import Command
