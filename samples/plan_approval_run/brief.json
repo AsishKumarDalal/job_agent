@@ -1,0 +1,89 @@
+{
+  "role": "Backend Engineer",
+  "location": "Berlin",
+  "generated_at": "2026-12-12T16:49:40.723812+00:00",
+  "summary": "We found 23 postings for Backend Engineer in Berlin across 23 employers. Median pay is 70,000 (based on 10 disclosures). The most requested skill is Python.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "23 relevant postings from 23 employers were analysed.",
+      "confidence": "Low",
+      "evidence_count": 10,
+      "evidence_ids": [
+        "in-030ad8372f247f89",
+        "in-d473c0017c7afb8e",
+        "in-6ee396212a51f8a8",
+        "in-3e13baff8d7eedd5",
+        "in-45620f0fcbc79b12",
+        "in-dc8e11a11a2847b5",
+        "in-6cefb839de47fa09",
+        "in-1f1253addd2314c8",
+        "in-3c3cdf11ffa2cca4",
+        "in-a662d7c0b387d3b7"
+      ]
+    },
+    {
+      "category": "Skills",
+      "finding": "The most requested skill is Python.",
+      "confidence": "Low",
+      "evidence_count": 10,
+      "evidence_ids": [
+        "in-030ad8372f247f89",
+        "in-d473c0017c7afb8e",
+        "in-6ee396212a51f8a8",
+        "in-3e13baff8d7eedd5",
+        "in-45620f0fcbc79b12",
+        "in-dc8e11a11a2847b5",
+        "in-6cefb839de47fa09",
+        "in-1f1253addd2314c8",
+        "in-3c3cdf11ffa2cca4",
+        "in-a662d7c0b387d3b7"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Backend Engineer",
+    "salary_band": "56,250–80,000 EUR per year (median 70,000)",
+    "top_skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "PostgreSQL",
+      "Kubernetes"
+    ],
+    "seniority": ""
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "23 postings from 23 employers with median pay 70,000 means several employers chase the same profile.",
+  "run_notes": {
+    "questions": [],
+    "fetched": 25,
+    "analysed": 23,
+    "retries": 1,
+    "assumptions": [
+      "User changed search location from Berlin to Munich.",
+      "User changed search titles to ['backend engineer']."
+    ],
+    "errors": [
+      "intake: primary attempt 1 failed: Set PRIMARY_MODEL for the primary model.",
+      "intake: primary attempt 2 failed: Set PRIMARY_MODEL for the primary model.",
+      "intake: primary attempt 3 failed: Set PRIMARY_MODEL for the primary model.",
+      "intake: fallback model failed: Set FALLBACK_MODEL for the fallback model.",
+      "intake: used deterministic parsing fallback",
+      "plan_search: primary attempt 1 failed: Set PRIMARY_MODEL for the primary model.",
+      "plan_search: primary attempt 2 failed: Set PRIMARY_MODEL for the primary model.",
+      "plan_search: primary attempt 3 failed: Set PRIMARY_MODEL for the primary model.",
+      "plan_search: fallback model failed: Set FALLBACK_MODEL for the fallback model.",
+      "plan_search: used deterministic plan fallback",
+      "fetch: model tool path unavailable (Set PRIMARY_MODEL for the primary model.); using deterministic fetch",
+      "clean: dropped 1 irrelevant postings",
+      "broaden: attempt 1 widened search to Germany (60 days)",
+      "clean: dropped 1 duplicate postings",
+      "write_brief: primary attempt 1 failed: Set PRIMARY_MODEL for the primary model.",
+      "write_brief: primary attempt 2 failed: Set PRIMARY_MODEL for the primary model.",
+      "write_brief: primary attempt 3 failed: Set PRIMARY_MODEL for the primary model.",
+      "write_brief: fallback model failed: Set FALLBACK_MODEL for the fallback model.",
+      "write_brief: used deterministic template fallback"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "role": "software",
+  "location": "Austin",
+  "generated_at": "2026-12-12T16:49:36.839862+00:00",
+  "summary": "We found 95 postings for software in Austin across 72 employers. Median pay is 109,602 (based on 54 disclosures). The most requested skill is Excel.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "95 relevant postings from 72 employers were analysed.",
+      "confidence": "Low",
+      "evidence_count": 10,
+      "evidence_ids": [
+        "in-3856995b9de6b2ed",
+        "in-93c20c4615c92179",
+        "li-4492831960",
+        "li-4477471528",
+        "li-4501724126",
+        "gd-1010350964491",
+        "in-1ee1866a5fa0d4c6",
+        "in-7739fe4ed9915a84",
+        "in-fff64c45107673ee",
+        "gd-1010349786050"
+      ]
+    },
+    {
+      "category": "Skills",
+      "finding": "The most requested skill is Excel.",
+      "confidence": "Low",
+      "evidence_count": 10,
+      "evidence_ids": [
+        "in-3856995b9de6b2ed",
+        "in-93c20c4615c92179",
+        "li-4492831960",
+        "li-4477471528",
+        "li-4501724126",
+        "gd-1010350964491",
+        "in-1ee1866a5fa0d4c6",
+        "in-7739fe4ed9915a84",
+        "in-fff64c45107673ee",
+        "gd-1010349786050"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "software",
+    "salary_band": "91,285–155,275 USD per year (median 109,602)",
+    "top_skills": [
+      "Excel",
+      "AWS",
+      "Java",
+      "React",
+      "Python"
+    ],
+    "seniority": ""
+  },
+  "hiring_outlook": "Hard to fill",
+  "outlook_reason": "95 postings from 72 employers with median pay 109,602 signal scarce talent and heavy competition.",
+  "run_notes": {
+    "questions": [
+      {
+        "question": "Which kind of Engineer do you mean (for example software, data, civil, or mechanical)?",
+        "answer": "software"
+      },
+      {
+        "question": "Do you mean the whole region/country, or a specific city?",
+        "answer": "Austin"
+      }
+    ],
+    "fetched": 135,
+    "analysed": 95,
+    "retries": 1,
+    "assumptions": [],
+    "errors": [
+      "intake: primary attempt 1 failed: Set PRIMARY_MODEL for the primary model.",
+      "intake: primary attempt 2 failed: Set PRIMARY_MODEL for the primary model.",
+      "intake: primary attempt 3 failed: Set PRIMARY_MODEL for the primary model.",
+      "intake: fallback model failed: Set FALLBACK_MODEL for the fallback model.",
+      "intake: used deterministic parsing fallback",
+      "plan_search: primary attempt 1 failed: Set PRIMARY_MODEL for the primary model.",
+      "plan_search: primary attempt 2 failed: Set PRIMARY_MODEL for the primary model.",
+      "plan_search: primary attempt 3 failed: Set PRIMARY_MODEL for the primary model.",
+      "plan_search: fallback model failed: Set FALLBACK_MODEL for the fallback model.",
+      "plan_search: used deterministic plan fallback",
+      "fetch: model tool path unavailable (Set PRIMARY_MODEL for the primary model.); using deterministic fetch",
+      "linkedin: response status code 429 (blocked: use a proxy)",
+      "clean: dropped 20 irrelevant postings",
+      "clean: dropped 2 duplicate postings",
+      "broaden: attempt 1 widened search to United States (60 days)",
+      "clean: dropped 37 irrelevant postings",
+      "clean: dropped 3 duplicate postings",
+      "write_brief: primary attempt 1 failed: Set PRIMARY_MODEL for the primary model.",
+      "write_brief: primary attempt 2 failed: Set PRIMARY_MODEL for the primary model.",
+      "write_brief: primary attempt 3 failed: Set PRIMARY_MODEL for the primary model.",
+      "write_brief: fallback model failed: Set FALLBACK_MODEL for the fallback model.",
+      "write_brief: used deterministic template fallback"
+    ]
+  }
+}

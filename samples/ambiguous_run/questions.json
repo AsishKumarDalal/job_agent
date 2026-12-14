@@ -1,0 +1,14 @@
+{
+  "questions": [
+    {
+      "id": "role_family",
+      "question": "Which kind of Engineer do you mean (for example software, data, civil, or mechanical)?",
+      "why": "The search titles and skills differ completely by role family."
+    },
+    {
+      "id": "location_detail",
+      "question": "Do you mean the whole region/country, or a specific city?",
+      "why": "A city search and a whole-country search return very different volumes."
+    }
+  ]
+}

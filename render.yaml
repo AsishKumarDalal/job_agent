@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: talent-scout
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt && pip install -e .
+    startCommand: streamlit run src/web/app.py --server.port $PORT --server.address 0.0.0.0
+    healthCheckPath: /_stcore/health
+    numInstances: 1
+    disk:
+      name: talent-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DB_DIR
+        value: /var/data
+      - key: CHECKPOINTER
+        value: sqlite
+      - key: AUTO_APPROVE_PLAN
+        value: "false"

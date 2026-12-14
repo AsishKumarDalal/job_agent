@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local SQLite data (never commit user data)
+db/*.db
+db/*.sqlite
+db/*.sqlite3
+db/*.db-shm
+db/*.db-wal
+db/*.sqlite-shm
+db/*.sqlite-wal
+db/*.sqlite3-shm
+db/*.sqlite3-wal
+
+# Generated data and logs
+samples/**/*.log
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

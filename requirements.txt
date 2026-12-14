@@ -1,0 +1,23 @@
+# Python dependencies for job_agent.
+# Install inside the project venv:
+#   source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Job listing source (selected instead of Adzuna; verified in .venv)
+python-jobspy==1.5.0
+
+# Agent runtime
+langgraph==1.3.3
+langchain-core==1.9.4
+langgraph-checkpoint-sqlite==3.2.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+# LLM provider adapters (installed both; config picks one by LLM_PROVIDER)
+langchain-anthropic==1.9.1
+langchain-openai==1.8.9
+
+# Web UI
+streamlit==1.68.0
+
+# Tests
+pytest==9.2.0

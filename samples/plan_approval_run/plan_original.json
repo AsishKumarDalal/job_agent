@@ -1,0 +1,12 @@
+{
+  "title_variants": [
+    "backend engineer",
+    "software engineer"
+  ],
+  "location": "Berlin",
+  "country_code": "de",
+  "max_days_old": 30,
+  "target_postings": 60,
+  "sort_by": "date",
+  "approved_by_user": false
+}
